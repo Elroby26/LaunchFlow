@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Productivity App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Fixed responsive navigation -->
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#home" class="brand">
+          <span class="brand__mark">SP</span>
+          <span class="brand__text">SmartProduct</span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav">
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#cta">Pricing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero" id="home">
+        <div class="container hero__content">
+          <div class="hero__copy">
+            <p class="eyebrow">Smart Productivity App</p>
+            <h1>Boost Your Productivity With Our Smart Solution</h1>
+            <p class="hero__description">
+              Discover an intelligent workspace built to help you focus, organize, and achieve more every day.
+            </p>
+            <a href="#cta" class="btn btn--primary">Get Started</a>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__device">
+              <div class="hero__device-glow"></div>
+              <div class="hero__device-screen">
+                <div class="hero__device-status">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="hero__device-content">
+                  <div class="hero__device-line"></div>
+                  <div class="hero__device-line"></div>
+                  <div class="hero__device-card">
+                    <div>
+                      <p>Daily focus plan</p>
+                      <strong>83% completion</strong>
+                    </div>
+                    <span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features section -->
+      <section class="section features" id="features">
+        <div class="container">
+          <div class="section__header">
+            <p class="eyebrow">Powerful Features</p>
+            <h2>Designed to help you stay focused and productive.</h2>
+          </div>
+
+          <div class="features__grid">
+            <article class="feature-card">
+              <div class="feature-card__icon">⚡</div>
+              <h3>Quick Setup</h3>
+              <p>Get started in minutes with intelligent onboarding and streamlined tools.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">📊</div>
+              <h3>Insightful Analytics</h3>
+              <p>Track your progress with clear dashboards and personalized productivity reports.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">🧠</div>
+              <h3>Smart Suggestions</h3>
+              <p>Receive adaptive recommendations that keep your workflow smooth and efficient.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">🌐</div>
+              <h3>Team Collaboration</h3>
+              <p>Share goals, ideas, and updates across teams with a unified workspace.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action section -->
+      <section class="section cta" id="cta">
+        <div class="container cta__content">
+          <div>
+            <p class="eyebrow">Ready to transform your day?</p>
+            <h2>Join thousands of professionals who work smarter every day.</h2>
+          </div>
+          <a href="#contact" class="btn btn--secondary">Join Us</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer" id="contact">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <p class="footer__copy">&copy; 2026 SmartProduct. All rights reserved.</p>
+          <p class="footer__contact">hello@smartproduct.com | +1 (234) 567-890</p>
+        </div>
+        <div class="footer__social">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
